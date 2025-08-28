@@ -1,0 +1,13 @@
+import random
+
+def generate_random_number():
+    return random.randint(1, 100)
+
+def calculate_square(num):
+    return num ** 2
+
+random_number = generate_random_number()
+squared_number = calculate_square(random_number)
+
+print("Random number:", random_number)
+print("Squared number:", squared_number)
